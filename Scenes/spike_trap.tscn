@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://pggmyc2ga2uw"]
+
+[ext_resource type="Texture2D" uid="uid://crarynur7v3bo" path="res://Sprites/Spikes.png" id="1_w2bc5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fkc1t"]
+size = Vector2(40, 40)
+
+[node name="Spike Trap" type="StaticBody2D" unique_id=1245851741]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=159657598]
+position = Vector2(1.4305115e-06, -1.4305115e-06)
+scale = Vector2(1.62, 1.62)
+texture = ExtResource("1_w2bc5")
+
+[node name="spikes" type="Area2D" parent="." unique_id=644381383]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="spikes" unique_id=459032138]
+shape = SubResource("RectangleShape2D_fkc1t")

@@ -5,12 +5,21 @@
 [ext_resource type="PackedScene" uid="uid://dqpy7lav6om31" path="res://Scenes/NPC.tscn" id="3_jpanv"]
 [ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="4_foia1"]
 [ext_resource type="PackedScene" uid="uid://ct02a8oa5e0h1" path="res://Scenes/potion.tscn" id="5_ww542"]
+[ext_resource type="PackedScene" uid="uid://pggmyc2ga2uw" path="res://Scenes/spike_trap.tscn" id="6_jpanv"]
+[ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="7_foia1"]
 
 [node name="Demo Scene" type="Node2D" unique_id=861680220]
 script = ExtResource("1_51fmb")
 
+[node name="portal" parent="." unique_id=788193003 instance=ExtResource("7_foia1")]
+position = Vector2(553, 22)
+room_change = 2
+
+[node name="Spike Trap" parent="." unique_id=1245851741 instance=ExtResource("6_jpanv")]
+position = Vector2(152, 130)
+
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_ww542")]
-position = Vector2(514, 248)
+position = Vector2(556, 147)
 
 [node name="CharacterBody2D" parent="." unique_id=548983514 instance=ExtResource("3_jpanv")]
 position = Vector2(431, 451)

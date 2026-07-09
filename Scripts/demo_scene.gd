@@ -6,10 +6,13 @@ var block = preload("res://Scenes/block.tscn")
 func _ready() -> void:
 	pass # Replace with function body.
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	for i in range(0, 23):
+func room_1():
+	for i in range(0, 10):
+		var instance = block.instantiate()
+		instance.position.x = i * 50 
+		instance.position.y = 0
+		add_child(instance)
+	for i in range(13, 23):
 		var instance = block.instantiate()
 		instance.position.x = i * 50 
 		instance.position.y = 0
@@ -29,3 +32,8 @@ func _process(_delta: float) -> void:
 		instance.position.x = i * 50 
 		instance.position.y = 620
 		add_child(instance)
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(_delta: float) -> void:
+	room_1()

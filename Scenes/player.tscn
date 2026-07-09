@@ -32,6 +32,6 @@ position = Vector2(-1, 1)
 shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="sword" parent="." unique_id=256732470 instance=ExtResource("3_i3pqv")]
-position = Vector2(-47, -3)
+position = Vector2(-1, -53)
 
 [connection signal="area_entered" from="player" to="." method="_on_player_area_entered"]

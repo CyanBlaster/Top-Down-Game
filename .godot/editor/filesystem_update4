@@ -14,3 +14,12 @@ res://Scenes/potion.gd
 res://Scripts/player.gd
 res://Scenes/test_enemy.tscn
 res://Scripts/test_enemy.gd
+res://spike_trap.tscn
+res://room_2.tscn
+res://room_2.gd
+res://portal.tscn
+res://portal.gd
+res://Scripts/portal.gd
+res://Scenes/portal.tscn
+res://Scenes/room_2.tscn
+res://Scripts/room_2.gd

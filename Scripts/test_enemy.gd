@@ -7,7 +7,7 @@ var timer = 1
 var direction = 1
 
 func _physics_process(delta: float) -> void:
-	velocity.x = direction * SPEED
+	#velocity.x = direction * SPEED
 	timer -= delta
 	if(timer <= 0):
 		direction *= -1

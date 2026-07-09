@@ -10,6 +10,8 @@ var timer = 0
 func _ready() -> void:
 	hide()
 
+	
+
 func _process(_delta: float) -> void: 
 	if(Input.is_action_pressed("left") && timer <= 0):
 		rotation = -PI/2
