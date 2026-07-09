@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://q2the8gppfxm"]
+
+[ext_resource type="Script" uid="uid://cu7wwnexsmo7y" path="res://Scripts/demo_scene.gd" id="1_51fmb"]
+[ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_ww542"]
+[ext_resource type="PackedScene" uid="uid://dqpy7lav6om31" path="res://Scenes/NPC.tscn" id="3_jpanv"]
+[ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="4_foia1"]
+[ext_resource type="PackedScene" uid="uid://ct02a8oa5e0h1" path="res://Scenes/potion.tscn" id="5_ww542"]
+
+[node name="Demo Scene" type="Node2D" unique_id=861680220]
+script = ExtResource("1_51fmb")
+
+[node name="player" parent="." unique_id=827082621 instance=ExtResource("2_ww542")]
+position = Vector2(514, 248)
+
+[node name="CharacterBody2D" parent="." unique_id=548983514 instance=ExtResource("3_jpanv")]
+position = Vector2(431, 451)
+
+[node name="test_enemy" parent="." unique_id=1687798481 instance=ExtResource("4_foia1")]
+position = Vector2(245, 319)
+
+[node name="test_enemy2" parent="." unique_id=1082715768 instance=ExtResource("4_foia1")]
+position = Vector2(793, 177)
+
+[node name="potion" parent="." unique_id=1825292831 instance=ExtResource("5_ww542")]
+position = Vector2(210, 206)

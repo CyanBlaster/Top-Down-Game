@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ct02a8oa5e0h1"]
+
+[ext_resource type="Texture2D" uid="uid://b0bn5pgn8e1ib" path="res://Sprites/potion.png" id="1_4l8vr"]
+[ext_resource type="Script" uid="uid://ckb7fp3qa6h4i" path="res://Scenes/potion.gd" id="1_nymo1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i2vt7"]
+size = Vector2(24, 24)
+
+[node name="potion" type="StaticBody2D" unique_id=1825292831]
+script = ExtResource("1_nymo1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2102724871]
+texture = ExtResource("1_4l8vr")
+
+[node name="potion" type="Area2D" parent="." unique_id=2001862359]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="potion" unique_id=1223471048]
+shape = SubResource("RectangleShape2D_i2vt7")
+
+[connection signal="area_entered" from="potion" to="." method="_on_area_2d_area_entered"]

@@ -1,0 +1,16 @@
+res://demo_scene.tscn
+res://test_enemy.gd
+res://player.gd
+res://sword.gd
+res://potion.tscn
+res://player.tscn
+res://Scenes/demo_scene.tscn
+res://Scenes/player.tscn
+res://Scripts/demo_scene.gd
+res://Scenes/sword.tscn
+res://Scripts/sword.gd
+res://Scenes/potion.tscn
+res://Scenes/potion.gd
+res://Scripts/player.gd
+res://Scenes/test_enemy.tscn
+res://Scripts/test_enemy.gd

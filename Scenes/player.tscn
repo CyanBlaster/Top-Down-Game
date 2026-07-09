@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://mosof74viw70"]
+
+[ext_resource type="Texture2D" uid="uid://bm0ak8xsxsi25" path="res://Sprites/Player.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://c4i7lk2cujbjx" path="res://Scripts/player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://3iy4ai2a8lcg" path="res://Scenes/sword.tscn" id="3_i3pqv"]
+[ext_resource type="PackedScene" uid="uid://uylamruao411" path="res://Scenes/health_bar.tscn" id="4_hqtel"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(28, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+size = Vector2(30, 50)
+
+[node name="player" type="CharacterBody2D" unique_id=827082621]
+script = ExtResource("1_onrkg")
+
+[node name="Health Bar" parent="." unique_id=1943210098 node_paths=PackedStringArray("player") instance=ExtResource("4_hqtel")]
+position = Vector2(-1, -43)
+player = NodePath("..")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1488515983]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1516302726]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_sh265")
+
+[node name="player" type="Area2D" parent="." unique_id=342782034]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1240729739]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="sword" parent="." unique_id=256732470 instance=ExtResource("3_i3pqv")]
+position = Vector2(-47, -3)
+
+[connection signal="area_entered" from="player" to="." method="_on_player_area_entered"]
