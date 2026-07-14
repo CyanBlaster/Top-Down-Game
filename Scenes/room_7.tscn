@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bpq5pnafofcnl"]
+
+[ext_resource type="Script" uid="uid://cq084lj6foty6" path="res://Scripts/room_7.gd" id="1_6vbdo"]
+[ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_4xkpy"]
+[ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_0f3y0"]
+[ext_resource type="PackedScene" uid="uid://da28wtvndq4or" path="res://Scenes/blue_key.tscn" id="4_hxc3c"]
+
+[node name="room_7" type="Node2D" unique_id=686207733]
+script = ExtResource("1_6vbdo")
+
+[node name="player" parent="." unique_id=827082621 instance=ExtResource("2_4xkpy")]
+position = Vector2(534, 364)
+
+[node name="portal" parent="." unique_id=788193003 instance=ExtResource("3_0f3y0")]
+position = Vector2(530, 26)
+room_change = 4
+
+[node name="portal2" parent="." unique_id=1267200088 instance=ExtResource("3_0f3y0")]
+position = Vector2(538, 676)
+room_change = 3
+
+[node name="blue_key" parent="." unique_id=1128430740 instance=ExtResource("4_hxc3c")]
+position = Vector2(290, 334)

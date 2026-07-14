@@ -14,23 +14,23 @@ func room_2():
 		instance.position.y = 0
 		add_child(instance) 
 		
-	for i in range(0, 6):
+	for i in range(0, 5):
 		var instance = block.instantiate()
 		instance.position.x = 0
 		instance.position.y = i * 50
 		add_child(instance)
-	for i in range(9, 14):
+	for i in range(8, 14):
 		var instance = block.instantiate()
 		instance.position.x = 0
 		instance.position.y = i * 50
 		add_child(instance)
 		
-	for i in range(0, 6):
+	for i in range(0, 5):
 		var instance = block.instantiate()
 		instance.position.x = 1132
 		instance.position.y = i * 50
 		add_child(instance)
-	for i in range(9, 14):
+	for i in range(8, 14):
 		var instance = block.instantiate()
 		instance.position.x = 1132
 		instance.position.y = i * 50

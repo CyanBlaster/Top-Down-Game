@@ -12,7 +12,7 @@
 script = ExtResource("1_51fmb")
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("7_foia1")]
-position = Vector2(553, 22)
+position = Vector2(556, -11)
 room_change = 2
 
 [node name="Spike Trap" parent="." unique_id=1245851741 instance=ExtResource("6_jpanv")]

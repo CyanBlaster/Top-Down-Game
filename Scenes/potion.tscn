@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ct02a8oa5e0h1"]
 
 [ext_resource type="Texture2D" uid="uid://b0bn5pgn8e1ib" path="res://Sprites/potion.png" id="1_4l8vr"]
-[ext_resource type="Script" uid="uid://ckb7fp3qa6h4i" path="res://Scenes/potion.gd" id="1_nymo1"]
+[ext_resource type="Script" uid="uid://ckb7fp3qa6h4i" path="res://Scripts/potion.gd" id="1_nymo1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i2vt7"]
 size = Vector2(24, 24)

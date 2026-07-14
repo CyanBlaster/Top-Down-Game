@@ -4,13 +4,14 @@
 [ext_resource type="Script" uid="uid://c05c15w77neec" path="res://Scripts/portal.gd" id="1_oi2tk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ef3v5"]
-size = Vector2(159.75, 83)
+size = Vector2(163.75, 85)
 
 [node name="portal" type="Node2D" unique_id=788193003]
+position = Vector2(1, 28)
 script = ExtResource("1_oi2tk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=38410732]
-position = Vector2(-1.0396738, -5.776609)
+position = Vector2(-1, -28)
 rotation = 4.712389
 scale = Vector2(0.27213582, 0.6560845)
 texture = ExtResource("1_0r486")
@@ -18,7 +19,7 @@ texture = ExtResource("1_0r486")
 [node name="Area2D" type="Area2D" parent="." unique_id=2098342162]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2085071863]
-position = Vector2(-2.875, -6.5)
+position = Vector2(-1, -27)
 shape = SubResource("RectangleShape2D_ef3v5")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

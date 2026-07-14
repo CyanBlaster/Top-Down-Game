@@ -4,8 +4,25 @@ class_name Player
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
-var health = 6
 var damage_timer = 0
+
+@export var red : Sprite2D
+@export var blue : Sprite2D
+@export var yellow : Sprite2D
+
+func _process(_delta: float) -> void:
+	if(global.red):
+		red.show()
+	else:
+		red.hide()
+	if(global.blue):
+		blue.show()
+	else:
+		blue.hide()
+	if(global.yellow):
+		yellow.show()
+	else:
+		yellow.hide()
 
 func _physics_process(delta: float) -> void:
 	if(damage_timer > 0):
@@ -15,13 +32,12 @@ func _physics_process(delta: float) -> void:
 		velocity = direction * SPEED
 		#velocity.y = direction * SPEED
 	else:
-		velocity = Vector2.ZERO
-
+		velocity = Vector2.ZERO 
 	move_and_slide()
 
 func _on_player_area_entered(area: Area2D) -> void:
 	if((area.name.begins_with("enemy") || area.name.begins_with("spikes")) && damage_timer <= 0):
-		health -= 1
+		global.health -= 1
 		damage_timer = 0.5
 	if area.name.begins_with("potion"):
-		health = 6
+		global.health = 6

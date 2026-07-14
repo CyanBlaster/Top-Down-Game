@@ -3,13 +3,27 @@
 [ext_resource type="Script" uid="uid://cuw7lxh3r7ymp" path="res://Scripts/room_2.gd" id="1_3lycl"]
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_3lycl"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="2_b204x"]
+[ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="4_a2ddn"]
+[ext_resource type="PackedScene" uid="uid://brpswq5t317km" path="res://key_portal.tscn" id="5_8aln6"]
 
 [node name="room 2" type="Node2D" unique_id=784113072]
 script = ExtResource("1_3lycl")
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("2_b204x")]
-position = Vector2(561, 646)
+position = Vector2(561, 695)
 room_change = 1
 
+[node name="vert_portal" parent="." unique_id=677148659 instance=ExtResource("4_a2ddn")]
+position = Vector2(31, 267)
+room_change = 3
+
+[node name="vert_portal2" parent="." unique_id=441373688 instance=ExtResource("4_a2ddn")]
+position = Vector2(1176, 273)
+room_change = 6
+
+[node name="key_portal" parent="." unique_id=873604157 instance=ExtResource("5_8aln6")]
+position = Vector2(566, -5)
+room_change = 10
+
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_3lycl")]
-position = Vector2(563, 567)
+position = Vector2(570, 306)

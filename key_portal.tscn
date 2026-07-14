@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://brpswq5t317km"]
+
+[ext_resource type="Script" uid="uid://7ee8vi00d057" path="res://key_portal.gd" id="1_eoemu"]
+[ext_resource type="Texture2D" uid="uid://ckjc80ng73q30" path="res://Sprites/key_portal.png" id="2_okt3k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eoemu"]
+size = Vector2(217.5, 111.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_okt3k"]
+size = Vector2(220, 26)
+
+[node name="key_portal" type="StaticBody2D" unique_id=1147741902 node_paths=PackedStringArray("label")]
+script = ExtResource("1_eoemu")
+label = NodePath("Label")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=247085322]
+position = Vector2(-6.70232, -5.58527)
+rotation = 1.5707964
+scale = Vector2(0.22838475, 0.43923327)
+texture = ExtResource("2_okt3k")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1239420434]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=264367926]
+position = Vector2(-5.75, -4.25)
+shape = SubResource("RectangleShape2D_eoemu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1709292447]
+position = Vector2(-5, 3)
+shape = SubResource("RectangleShape2D_okt3k")
+
+[node name="Label" type="Label" parent="." unique_id=2081869536]
+offset_left = -84.0
+offset_top = 24.0
+offset_right = 91.0
+offset_bottom = 99.0
+text = "You lack the keys to
+open this door! Search
+the dungeon for them!"
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_exited" from="Area2D" to="." method="_on_area_2d_area_exited"]

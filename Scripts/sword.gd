@@ -33,7 +33,7 @@ func _physics_process(delta: float) -> void:
 		print("a")
 		position = recent_direction
 		if(recent_direction == Vector2(0, 1)):
-			position.y += 50
+			position.y += 50 
 		elif(recent_direction == Vector2(0, -1)):
 			position.y -= 50
 		elif(recent_direction == Vector2(1, 0)):

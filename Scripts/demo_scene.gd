@@ -4,7 +4,7 @@ extends Node2D
 var block = preload("res://Scenes/block.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	pass
 
 func room_1():
 	for i in range(0, 10):

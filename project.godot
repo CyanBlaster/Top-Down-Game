@@ -15,6 +15,10 @@ run/main_scene="uid://q2the8gppfxm"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://Sprites/icon.svg"
 
+[autoload]
+
+global="*uid://de7j5wmvqq5j4"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")

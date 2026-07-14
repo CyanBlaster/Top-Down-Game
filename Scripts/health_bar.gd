@@ -25,7 +25,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	health = player.health
+	health = global.health
 	
 	if health == 6:
 		heart3full.show()
