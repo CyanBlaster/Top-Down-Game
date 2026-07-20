@@ -10,6 +10,10 @@ var damage_timer = 0
 @export var blue : Sprite2D
 @export var yellow : Sprite2D
 
+func _ready() -> void:
+	global.weapon = 1
+	
+
 func _process(_delta: float) -> void:
 	if(global.red):
 		red.show()
@@ -23,6 +27,10 @@ func _process(_delta: float) -> void:
 		yellow.show()
 	else:
 		yellow.hide()
+	
+	if(global.health <= 0):
+		get_tree().change_scene_to_file("res://Scenes/demo_scene.tscn")
+		global.health = 6
 
 func _physics_process(delta: float) -> void:
 	if(damage_timer > 0):

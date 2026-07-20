@@ -29,11 +29,12 @@ shape = SubResource("CircleShape2D_ll5ud")
 
 [node name="Label" type="Label" parent="." unique_id=58900367]
 visible = false
-offset_left = -23.0
-offset_top = -49.0
-offset_right = 22.0
-offset_bottom = -26.0
-text = "Hello!"
+offset_left = -96.0
+offset_top = -82.0
+offset_right = 132.0
+offset_bottom = -33.0
+text = "Collect the keys. Kill the Boss.
+Kapeesh? Kapeesh."
 
 [node name="Label2" type="Label" parent="." unique_id=1610809111]
 visible = false

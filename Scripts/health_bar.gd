@@ -29,6 +29,8 @@ func _process(_delta: float) -> void:
 	
 	if health == 6:
 		heart3full.show()
+		heart2full.show()
+		heart1full.show()
 	elif health == 5:
 		heart3half.show() 
 		heart3full.hide()

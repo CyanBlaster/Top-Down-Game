@@ -12,7 +12,7 @@ script = ExtResource("1_l41wr")
 position = Vector2(514, 330)
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("3_kul8h")]
-position = Vector2(525, 678)
+position = Vector2(551, 680)
 room_change = 7
 
 [node name="vert_portal" parent="." unique_id=677148659 instance=ExtResource("4_nb8h8")]

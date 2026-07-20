@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bxae063j035d5"]
+
+[ext_resource type="Script" uid="uid://se061xrfbayv" path="res://miniboss.gd" id="1_rk00j"]
+[ext_resource type="Texture2D" uid="uid://pbwuc4qymtnq" path="res://Sprites/miniboss.png" id="2_rk00j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rk00j"]
+size = Vector2(111.375, 110.875)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ns3yl"]
+size = Vector2(50, 48)
+
+[node name="Miniboss" type="CharacterBody2D" unique_id=2067418818]
+script = ExtResource("1_rk00j")
+
+[node name="enemy" type="Area2D" parent="." unique_id=150437575]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy" unique_id=1353974105]
+position = Vector2(-0.6875, 0.4375)
+shape = SubResource("RectangleShape2D_rk00j")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=792526926]
+position = Vector2(1.9073486e-06, -3.8146973e-06)
+scale = Vector2(0.8666992, 0.8666992)
+texture = ExtResource("2_rk00j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1998309816]
+shape = SubResource("RectangleShape2D_ns3yl")
+
+[connection signal="area_entered" from="enemy" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_shape_entered" from="enemy" to="." method="_on_area_2d_area_shape_entered"]
+[connection signal="body_entered" from="enemy" to="." method="_on_area_2d_body_entered"]

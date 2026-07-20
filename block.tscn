@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://djk2xeh3606uf"]
+
+[ext_resource type="Texture2D" uid="uid://dq5m7pe4ov5mx" path="res://Sprites/enemy.svg" id="1_im0tn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xfwl5"]
+size = Vector2(52, 52)
+
+[node name="Block" type="Node2D" unique_id=629840333]
+
+[node name="Block" type="StaticBody2D" parent="." unique_id=1559684835]
+
+[node name="Sprite2D" type="Sprite2D" parent="Block" unique_id=807737793]
+position = Vector2(0.4999966, 0.50000036)
+scale = Vector2(0.4140626, 0.4140626)
+texture = ExtResource("1_im0tn")
+
+[node name="Block" type="CollisionShape2D" parent="Block" unique_id=1374758668]
+shape = SubResource("RectangleShape2D_xfwl5")

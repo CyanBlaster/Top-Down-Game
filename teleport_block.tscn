@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cm7r7hselbsn5"]
+
+[ext_resource type="Texture2D" uid="uid://c4es3rlmgj73j" path="res://Sprites/portal_block.png" id="1_5d7hm"]
+[ext_resource type="Script" uid="uid://6ppupco0rlt2" path="res://teleport_block.gd" id="1_vergc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vergc"]
+size = Vector2(50, 50)
+
+[node name="teleport_block" type="StaticBody2D" unique_id=634964427]
+script = ExtResource("1_vergc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=471188619]
+texture = ExtResource("1_5d7hm")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1874253466]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=281230717]
+shape = SubResource("RectangleShape2D_vergc")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

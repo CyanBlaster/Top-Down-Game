@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://cwhco7xlhhke7"]
 
-[ext_resource type="Texture2D" uid="uid://dq5m7pe4ov5mx" path="res://Sprites/icon.svg" id="1_im0tn"]
+[ext_resource type="Texture2D" uid="uid://dq5m7pe4ov5mx" path="res://Sprites/enemy.svg" id="1_im0tn"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xfwl5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5d32t"]
 size = Vector2(54, 54)
 
-[node name="StaticBody2D" type="StaticBody2D" unique_id=538596017]
+[node name="block" type="StaticBody2D" unique_id=538596017]
 physics_material_override = SubResource("PhysicsMaterial_xfwl5")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1525495829]
+[node name="block" type="CollisionShape2D" parent="." unique_id=1525495829]
 shape = SubResource("RectangleShape2D_5d32t")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=564143267]

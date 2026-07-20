@@ -28,7 +28,7 @@ func _process(_delta: float) -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if(Input.is_action_just_pressed("ui_accept") && !slash):
+	if(Input.is_action_just_pressed("ui_accept") && !slash && global.weapon == 1):
 		show()
 		print("a")
 		position = recent_direction

@@ -32,3 +32,16 @@ res://Scenes/room_2.tscn
 res://Scripts/sword.gd
 res://Scenes/spike_trap.tscn
 res://Scripts/health_bar.gd
+res://Scripts/room_2.gd
+res://block.tscn
+res://teleport_block.tscn
+res://teleport_block.gd
+res://Scenes/test_enemy.tscn
+res://Scripts/test_enemy.gd
+res://Scenes/block.tscn
+res://Scripts/potion.gd
+res://miniboss.tscn
+res://miniboss.gd
+res://Scenes/NPC.tscn
+res://Scenes/sword.tscn
+res://Scenes/potion.tscn

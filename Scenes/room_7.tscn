@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_4xkpy"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_0f3y0"]
 [ext_resource type="PackedScene" uid="uid://da28wtvndq4or" path="res://Scenes/blue_key.tscn" id="4_hxc3c"]
+[ext_resource type="PackedScene" uid="uid://pggmyc2ga2uw" path="res://Scenes/spike_trap.tscn" id="5_hel6c"]
+[ext_resource type="PackedScene" uid="uid://djk2xeh3606uf" path="res://block.tscn" id="6_gvmp5"]
+[ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="7_dsm51"]
 
 [node name="room_7" type="Node2D" unique_id=686207733]
 script = ExtResource("1_6vbdo")
@@ -12,12 +15,51 @@ script = ExtResource("1_6vbdo")
 position = Vector2(534, 364)
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("3_0f3y0")]
-position = Vector2(530, 26)
+position = Vector2(541, 26)
 room_change = 4
 
 [node name="portal2" parent="." unique_id=1267200088 instance=ExtResource("3_0f3y0")]
-position = Vector2(538, 676)
+position = Vector2(543, 676)
 room_change = 3
 
 [node name="blue_key" parent="." unique_id=1128430740 instance=ExtResource("4_hxc3c")]
-position = Vector2(290, 334)
+position = Vector2(198, 112)
+
+[node name="Spike Trap" parent="." unique_id=1245851741 instance=ExtResource("5_hel6c")]
+position = Vector2(148, 53)
+
+[node name="Spike Trap" parent="Spike Trap" unique_id=1381283920 instance=ExtResource("5_hel6c")]
+position = Vector2(98, 0)
+
+[node name="Spike Trap" parent="Spike Trap/Spike Trap" unique_id=1280771520 instance=ExtResource("5_hel6c")]
+position = Vector2(-2, 113)
+
+[node name="Spike Trap" parent="Spike Trap/Spike Trap/Spike Trap" unique_id=1250236541 instance=ExtResource("5_hel6c")]
+position = Vector2(-97, 0)
+
+[node name="Block" parent="." unique_id=1130996762 instance=ExtResource("6_gvmp5")]
+position = Vector2(140, 263)
+
+[node name="Block2" parent="Block" unique_id=565492015 instance=ExtResource("6_gvmp5")]
+position = Vector2(52, 0)
+
+[node name="Block2" parent="Block/Block2" unique_id=1841135582 instance=ExtResource("6_gvmp5")]
+position = Vector2(52, 0)
+
+[node name="Block2" parent="Block/Block2/Block2" unique_id=841294873 instance=ExtResource("6_gvmp5")]
+position = Vector2(52, 0)
+
+[node name="Block2" parent="Block/Block2/Block2/Block2" unique_id=1674215632 instance=ExtResource("6_gvmp5")]
+position = Vector2(0, -52)
+
+[node name="Block2" parent="Block/Block2/Block2/Block2/Block2" unique_id=2133993615 instance=ExtResource("6_gvmp5")]
+position = Vector2(0, -52)
+
+[node name="Block2" parent="Block/Block2/Block2/Block2/Block2/Block2" unique_id=1323703536 instance=ExtResource("6_gvmp5")]
+position = Vector2(0, -52)
+
+[node name="Block2" parent="Block/Block2/Block2/Block2/Block2/Block2/Block2" unique_id=17125655 instance=ExtResource("6_gvmp5")]
+position = Vector2(0, -52)
+
+[node name="test_enemy" parent="." unique_id=1687798481 instance=ExtResource("7_dsm51")]
+position = Vector2(481, 455)
