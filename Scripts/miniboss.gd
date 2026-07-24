@@ -15,23 +15,29 @@ func _physics_process(delta: float) -> void:
 	if(recover > 0):
 		recover -= delta
 	if(timer <= 0):
-		timer = 1
-		if(Direct == 4):
+		timer = 2
+		if(Direct == 6):
 			Direct = 1
 		else:
 			Direct += 1
 	if(Direct == 1):
 		directionx = 1
 		directiony = 1
-	elif(Direct == 2):
-		directionx = 1
-		directiony = -1
 	elif(Direct == 3):
-		directionx = -1
+		directionx = 1
 		directiony = -1
 	elif(Direct == 4):
 		directionx = -1
+		directiony = -1
+	elif(Direct == 6):
+		directionx = -1
 		directiony = 1
+	elif(Direct == 2):
+		directionx = 1
+		directiony = 0
+	elif(Direct == 5):
+		directionx = -1
+		directiony = 0
 	move_and_slide() 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	print(area) 
@@ -50,7 +56,7 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		directiony *= - 1
 		timer = 0.5
 func _on_enemy_body_entered(body: Node2D) -> void:
-	if(body.name.begins_with("blade") && body.is_visible_in_tree()):
+	if(body.name.begins_with("blade")):
 		health -= 1
 		if(health <= 0):
 			var instance = key.instantiate()

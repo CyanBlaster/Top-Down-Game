@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d4jjxokq52hce"]
+
+[ext_resource type="Script" uid="uid://bu220gogvyej0" path="res://Scenes/laser.gd" id="1_mou6w"]
+[ext_resource type="Texture2D" uid="uid://dg7cpef6uparj" path="res://Sprites/laser.png" id="1_r1bh0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r1bh0"]
+size = Vector2(175, 673.5)
+
+[node name="laser" type="CharacterBody2D" unique_id=1030099461 node_paths=PackedStringArray("a")]
+script = ExtResource("1_mou6w")
+a = NodePath("enemy/CollisionShape2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1489708073]
+position = Vector2(17.999998, 192)
+rotation = -1.5707964
+scale = Vector2(1.7132616, 1.7965616)
+texture = ExtResource("1_r1bh0")
+
+[node name="enemy" type="Area2D" parent="." unique_id=1577967157]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy" unique_id=1312647271]
+position = Vector2(0, 334.25)
+shape = SubResource("RectangleShape2D_r1bh0")

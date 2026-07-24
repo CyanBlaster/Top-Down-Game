@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://brpswq5t317km"]
 
-[ext_resource type="Script" uid="uid://7ee8vi00d057" path="res://key_portal.gd" id="1_eoemu"]
+[ext_resource type="Script" uid="uid://7ee8vi00d057" path="res://Scripts/key_portal.gd" id="1_eoemu"]
 [ext_resource type="Texture2D" uid="uid://ckjc80ng73q30" path="res://Sprites/key_portal.png" id="2_okt3k"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eoemu"]

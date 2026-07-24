@@ -6,6 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fhudi"]
 size = Vector2(26, 50)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8vtti"]
+size = Vector2(5, 29)
+
 [node name="yellow_key" type="StaticBody2D" unique_id=694565903]
 script = ExtResource("1_fhudi")
 
@@ -16,5 +19,9 @@ texture = ExtResource("1_m8j2l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1134559552]
 shape = SubResource("RectangleShape2D_fhudi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=854245361]
+position = Vector2(0.5, 1.5)
+shape = SubResource("RectangleShape2D_8vtti")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

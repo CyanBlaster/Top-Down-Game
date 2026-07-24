@@ -6,8 +6,10 @@ const JUMP_VELOCITY = -400.0
 var slash = false
 var recent_direction = Vector2(1, 0)
 var timer = 0
+@export var a : CollisionShape2D
 
 func _ready() -> void:
+	a.set_deferred("disabled", true)
 	hide()
 
 	
@@ -44,8 +46,10 @@ func _physics_process(delta: float) -> void:
 	
 	if(timer > 0):
 		show()
+		a.set_deferred("disabled", false)
 		timer -= delta
 		if(timer <= 0):
+			a.set_deferred("disabled", true)
 			timer = 0
 			hide()
 	move_and_slide()

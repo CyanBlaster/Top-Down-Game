@@ -59,7 +59,7 @@ func _process(_delta: float) -> void:
 	else:
 		heart3half.hide() 
 		heart3full.hide()
-		heart2half.hide() 
+		heart2half.hide()
 		heart2full.hide()
 		heart1full.hide()
 		heart1half.hide()

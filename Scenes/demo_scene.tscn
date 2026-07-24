@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://q2the8gppfxm"]
 
 [ext_resource type="Script" uid="uid://cu7wwnexsmo7y" path="res://Scripts/demo_scene.gd" id="1_51fmb"]
+[ext_resource type="Texture2D" uid="uid://cmhjibd53sehv" path="res://Sprites/ground.png" id="2_r4wj5"]
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_ww542"]
 [ext_resource type="PackedScene" uid="uid://dqpy7lav6om31" path="res://Scenes/NPC.tscn" id="3_jpanv"]
 [ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="4_foia1"]
@@ -10,6 +11,11 @@
 
 [node name="Demo Scene" type="Node2D" unique_id=861680220]
 script = ExtResource("1_51fmb")
+
+[node name="Ground" type="Sprite2D" parent="." unique_id=193994188]
+position = Vector2(595, 349.5)
+scale = Vector2(24.8, 14.98)
+texture = ExtResource("2_r4wj5")
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("7_foia1")]
 position = Vector2(556, -11)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bxae063j035d5"]
 
-[ext_resource type="Script" uid="uid://se061xrfbayv" path="res://miniboss.gd" id="1_rk00j"]
+[ext_resource type="Script" uid="uid://se061xrfbayv" path="res://Scripts/miniboss.gd" id="1_rk00j"]
 [ext_resource type="Texture2D" uid="uid://pbwuc4qymtnq" path="res://Sprites/miniboss.png" id="2_rk00j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rk00j"]

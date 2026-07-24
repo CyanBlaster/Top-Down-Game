@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bi5aadmi26tiv"]
+
+[ext_resource type="Texture2D" uid="uid://451cne30522l" path="res://Sprites/boss_fight.png" id="1_0bnu1"]
+[ext_resource type="Script" uid="uid://d2a7pdkiqexwl" path="res://Scenes/boss.gd" id="1_wwfse"]
+[ext_resource type="PackedScene" uid="uid://d4jjxokq52hce" path="res://Scenes/laser.tscn" id="3_cxrok"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6xxrv"]
+radius = 20.09975
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_skx2t"]
+radius = 108.46658
+
+[node name="Boss" type="CharacterBody2D" unique_id=1854678124]
+script = ExtResource("1_wwfse")
+
+[node name="Monster" type="Sprite2D" parent="." unique_id=1667715909]
+position = Vector2(-1, 0)
+scale = Vector2(2.3, 2.3)
+texture = ExtResource("1_0bnu1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2102429082]
+position = Vector2(-2, 32)
+shape = SubResource("CircleShape2D_6xxrv")
+
+[node name="enemy" type="Area2D" parent="." unique_id=685208003]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy" unique_id=1489983749]
+position = Vector2(-1, 11)
+shape = SubResource("CircleShape2D_skx2t")
+
+[node name="Laser" parent="." unique_id=1030099461 instance=ExtResource("3_cxrok")]
+position = Vector2(0, 2)
+
+[connection signal="area_entered" from="enemy" to="." method="_on_enemy_area_entered"]
+[connection signal="body_entered" from="enemy" to="." method="_on_enemy_body_entered"]

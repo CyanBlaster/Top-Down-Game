@@ -38,7 +38,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide() 
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	print(area) 
-	if(area.name.begins_with("blade") && area.is_visible_in_tree()):
+	if(area.name.begins_with("blade")):
 		queue_free() 
 	if(area.name.begins_with("block") || area.name.begins_with("spikes")):
 		print("block")
@@ -47,10 +47,5 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		timer = 0.5
 
 func _on_enemy_body_entered(body: Node2D) -> void:
-	if(body.name.begins_with("blade") && body.is_visible_in_tree()):
+	if(body.name.begins_with("blade")):
 		queue_free()
-	#if(body.name.begins_with("block")):
-		#print("block")
-		#directionx *= - 1
-		#directiony *= - 1
-		#timer = 0.5

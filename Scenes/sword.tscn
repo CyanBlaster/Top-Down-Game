@@ -6,8 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o8xsq"]
 size = Vector2(15.999995, 58.999996)
 
-[node name="blade" type="CharacterBody2D" unique_id=256732470]
+[node name="blade" type="CharacterBody2D" unique_id=256732470 node_paths=PackedStringArray("a")]
 script = ExtResource("1_e4ynd")
+a = NodePath("blade/CollisionShape2D")
 
 [node name="blade" type="Area2D" parent="." unique_id=1910932500]
 position = Vector2(4.7683716e-07, -1.9073486e-06)

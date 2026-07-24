@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cm7r7hselbsn5"]
 
 [ext_resource type="Texture2D" uid="uid://c4es3rlmgj73j" path="res://Sprites/portal_block.png" id="1_5d7hm"]
-[ext_resource type="Script" uid="uid://6ppupco0rlt2" path="res://teleport_block.gd" id="1_vergc"]
+[ext_resource type="Script" uid="uid://6ppupco0rlt2" path="res://Scripts/teleport_block.gd" id="1_vergc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vergc"]
 size = Vector2(50, 50)

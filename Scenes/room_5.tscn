@@ -1,15 +1,13 @@
 [gd_scene format=3 uid="uid://dgyp5a6moclk2"]
 
 [ext_resource type="Script" uid="uid://bd11sg4h4vf5g" path="res://Scripts/room_5.gd" id="1_dkl7r"]
+[ext_resource type="Texture2D" uid="uid://cmhjibd53sehv" path="res://Sprites/ground.png" id="2_faa2o"]
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_qcrq8"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_arv8k"]
 [ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="4_faa2o"]
 
 [node name="room_5" type="Node2D" unique_id=806118936]
 script = ExtResource("1_dkl7r")
-
-[node name="player" parent="." unique_id=827082621 instance=ExtResource("2_qcrq8")]
-position = Vector2(546, 340)
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("3_arv8k")]
 position = Vector2(541, 682)
@@ -18,3 +16,11 @@ room_change = 9
 [node name="vert_portal" parent="." unique_id=677148659 instance=ExtResource("4_faa2o")]
 position = Vector2(24, 267)
 room_change = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=347740812]
+position = Vector2(580, 325)
+scale = Vector2(24.2, 14)
+texture = ExtResource("2_faa2o")
+
+[node name="player" parent="." unique_id=827082621 instance=ExtResource("2_qcrq8")]
+position = Vector2(546, 340)

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://f6iyufeyufr"]
+
+[ext_resource type="Texture2D" uid="uid://cq0qq17r81o4u" path="res://Sprites/SAW.png" id="1_7c5v0"]
+[ext_resource type="Script" uid="uid://bei5abchewer3" path="res://saw.gd" id="1_ddabk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ddabk"]
+radius = 23.021729
+
+[node name="saw" type="CharacterBody2D" unique_id=830628619]
+script = ExtResource("1_ddabk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1514509375]
+texture = ExtResource("1_7c5v0")
+
+[node name="enemy" type="Area2D" parent="." unique_id=2025109038]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy" unique_id=1686560906]
+shape = SubResource("CircleShape2D_ddabk")

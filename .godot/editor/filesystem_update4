@@ -45,3 +45,16 @@ res://miniboss.gd
 res://Scenes/NPC.tscn
 res://Scenes/sword.tscn
 res://Scenes/potion.tscn
+res://Scenes/vert_portal.tscn
+res://Scenes/demo_scene.tscn
+res://Scenes/miniboss.tscn
+res://Scenes/teleport_block.tscn
+res://Scripts/miniboss.gd
+res://Scenes/boss.tscn
+res://Scenes/boss.gd
+res://Scenes/laser.tscn
+res://Scenes/laser.gd
+res://saw.tscn
+res://saw.gd
+res://boomerang.tscn
+res://boomerang.gd

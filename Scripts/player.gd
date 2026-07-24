@@ -15,6 +15,10 @@ func _ready() -> void:
 	
 
 func _process(_delta: float) -> void:
+	if Input.is_action_just_pressed("weapon 1"):
+		global.weapon = 1
+	if Input.is_action_just_pressed("weapon 2"):
+		global.weapon = 2
 	if(global.red):
 		red.show()
 	else:
