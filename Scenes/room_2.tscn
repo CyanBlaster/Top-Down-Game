@@ -6,9 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="2_b204x"]
 [ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="4_a2ddn"]
 [ext_resource type="PackedScene" uid="uid://brpswq5t317km" path="res://Scenes/key_portal.tscn" id="5_8aln6"]
-[ext_resource type="PackedScene" uid="uid://dq8objxnx76lr" path="res://Scenes/red_key.tscn" id="7_shwdd"]
-[ext_resource type="PackedScene" uid="uid://da28wtvndq4or" path="res://Scenes/blue_key.tscn" id="8_4qow7"]
-[ext_resource type="PackedScene" uid="uid://cvqk5sym8u61p" path="res://Scenes/yellow_key.tscn" id="9_ghlka"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="10_4qow7"]
 
 [node name="room 2" type="Node2D" unique_id=784113072]
 script = ExtResource("1_3lycl")
@@ -34,12 +32,7 @@ texture = ExtResource("2_6vblq")
 position = Vector2(566, -5)
 room_change = 10
 
-[node name="red_key" parent="." unique_id=792133798 instance=ExtResource("7_shwdd")]
-
-[node name="blue_key" parent="red_key" unique_id=1128430740 instance=ExtResource("8_4qow7")]
-
-[node name="yellow_key" parent="red_key/blue_key" unique_id=694565903 instance=ExtResource("9_ghlka")]
-position = Vector2(570, 317)
-
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_3lycl")]
 position = Vector2(570, 306)
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("10_4qow7")]

@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://pggmyc2ga2uw" path="res://Scenes/spike_trap.tscn" id="5_hel6c"]
 [ext_resource type="PackedScene" uid="uid://djk2xeh3606uf" path="res://Scenes/other_block.tscn" id="6_gvmp5"]
 [ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="7_dsm51"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="9_8bf6j"]
 
 [node name="room_7" type="Node2D" unique_id=686207733]
 script = ExtResource("1_6vbdo")
@@ -69,3 +70,5 @@ position = Vector2(0, -52)
 
 [node name="test_enemy" parent="." unique_id=1687798481 instance=ExtResource("7_dsm51")]
 position = Vector2(481, 455)
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("9_8bf6j")]

@@ -5,12 +5,17 @@
 [ext_resource type="Texture2D" uid="uid://cmhjibd53sehv" path="res://Sprites/ground.png" id="2_unda6"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_4nf7w"]
 [ext_resource type="PackedScene" uid="uid://bi5aadmi26tiv" path="res://Scenes/boss.tscn" id="5_8xse1"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="6_0e0cd"]
+[ext_resource type="PackedScene" uid="uid://ct02a8oa5e0h1" path="res://Scenes/potion.tscn" id="7_d31lc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8xse1"]
+size = Vector2(1201, 25)
 
 [node name="room_10" type="Node2D" unique_id=289111163]
 script = ExtResource("1_b6ytg")
 
 [node name="portal" parent="." unique_id=788193003 instance=ExtResource("3_4nf7w")]
-position = Vector2(549, 680)
+position = Vector2(-281, 409)
 room_change = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1055803002]
@@ -19,7 +24,19 @@ scale = Vector2(24.32, 14.12)
 texture = ExtResource("2_unda6")
 
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_s55mo")]
-position = Vector2(538, 316)
+position = Vector2(577, 606)
 
 [node name="Boss" parent="." unique_id=1854678124 instance=ExtResource("5_8xse1")]
 position = Vector2(106, 92)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1196642714]
+position = Vector2(106, 92)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=408178997]
+position = Vector2(472, 554.5)
+shape = SubResource("RectangleShape2D_8xse1")
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("6_0e0cd")]
+
+[node name="potion" parent="." unique_id=1825292831 instance=ExtResource("7_d31lc")]
+position = Vector2(574, 413)

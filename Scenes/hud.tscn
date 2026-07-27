@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://b6ju6ljkkijik"]
+
+[ext_resource type="Script" uid="uid://condhkyh35ia3" path="res://Scenes/hud.gd" id="1_bjfho"]
+[ext_resource type="PackedScene" uid="uid://j6l2esonrjm3" path="res://Scenes/weapons_tracker.tscn" id="1_e0onf"]
+[ext_resource type="Texture2D" uid="uid://bv83ftd5hadge" path="res://Sprites/Solid_black.svg.webp" id="1_fccik"]
+[ext_resource type="Texture2D" uid="uid://8mki4mnjuts7" path="res://Sprites/red_key.png" id="4_36asn"]
+[ext_resource type="Texture2D" uid="uid://dekom2bn4g2ho" path="res://Sprites/blue_key.png" id="5_8jye8"]
+[ext_resource type="Texture2D" uid="uid://dlodqg4bjjri5" path="res://Sprites/yellow_key.png" id="6_43w4t"]
+
+[node name="HUD" type="Node2D" unique_id=2072254668 node_paths=PackedStringArray("red", "blue", "yellow")]
+script = ExtResource("1_bjfho")
+red = NodePath("Red")
+blue = NodePath("Blue")
+yellow = NodePath("Yellow")
+
+[node name="SolidBlack_svg" type="Sprite2D" parent="." unique_id=517256618]
+position = Vector2(964, 597)
+scale = Vector2(0.29531252, 0.08164062)
+texture = ExtResource("1_fccik")
+
+[node name="weapons_tracker" parent="." unique_id=1677646056 instance=ExtResource("1_e0onf")]
+position = Vector2(1083, 597)
+
+[node name="Label" type="Label" parent="." unique_id=1420888312]
+offset_left = 987.0
+offset_top = 582.0
+offset_right = 1176.0
+offset_bottom = 605.0
+text = "Weapon:"
+
+[node name="Label2" type="Label" parent="." unique_id=1366500720]
+offset_left = 838.0
+offset_top = 582.0
+offset_right = 1027.0
+offset_bottom = 605.0
+text = "Keys:"
+
+[node name="Red" type="Sprite2D" parent="." unique_id=1558144449]
+position = Vector2(895, 600)
+texture = ExtResource("4_36asn")
+
+[node name="Blue" type="Sprite2D" parent="." unique_id=315217127]
+position = Vector2(925, 600)
+texture = ExtResource("5_8jye8")
+
+[node name="Yellow" type="Sprite2D" parent="." unique_id=1115635730]
+position = Vector2(956, 600)
+texture = ExtResource("6_43w4t")

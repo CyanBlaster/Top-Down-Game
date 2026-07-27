@@ -13,9 +13,9 @@ func _ready() -> void:
 	a.set_deferred("disabled", true)
 	hide()
 
+func _process(_delta: float) -> void:
+	#top_level = true
 	
-
-func _process(_delta: float) -> void: 
 	if(Input.is_action_pressed("left") && timer <= 0):
 		rotation = -PI/2
 		recent_direction = Vector2(-1, 0)
@@ -28,7 +28,6 @@ func _process(_delta: float) -> void:
 	elif(Input.is_action_pressed("down") && timer <= 0):
 		rotation = PI
 		recent_direction = Vector2(0, 1)
-
 
 func _physics_process(delta: float) -> void:
 	if(boomerang_timer > 0):

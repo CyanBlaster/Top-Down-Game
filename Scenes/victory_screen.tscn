@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cisuqxdor75bj"]
+
+[ext_resource type="Script" uid="uid://ch6ycis0qebop" path="res://Scenes/victory_screen.gd" id="1_fmvqe"]
+[ext_resource type="Texture2D" uid="uid://didpbeos2w8xm" path="res://Sprites/end_screen.png" id="1_mubwb"]
+[ext_resource type="Texture2D" uid="uid://d1u6gvr1fp0ff" path="res://Sprites/win_text.png" id="2_fmvqe"]
+
+[node name="victory_screen" type="Node2D" unique_id=35718805]
+script = ExtResource("1_fmvqe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=889285866]
+position = Vector2(576.3333, 425.24997)
+scale = Vector2(5.81, 5.8099995)
+texture = ExtResource("1_mubwb")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=226538303]
+position = Vector2(396, 116.00001)
+scale = Vector2(5.2, 5.2)
+texture = ExtResource("2_fmvqe")
+
+[node name="Label" type="Label" parent="." unique_id=480876334]
+offset_left = 939.0
+offset_top = 475.0
+offset_right = 1111.0
+offset_bottom = 498.0
+text = "Press Space to Replay!"

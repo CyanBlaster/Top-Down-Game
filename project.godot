@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TopDownGame"
-run/main_scene="uid://q2the8gppfxm"
+run/main_scene="uid://dhtepjxyc1tt"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://Sprites/enemy.svg"
 

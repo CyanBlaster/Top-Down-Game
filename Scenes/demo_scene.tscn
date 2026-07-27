@@ -5,9 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_ww542"]
 [ext_resource type="PackedScene" uid="uid://dqpy7lav6om31" path="res://Scenes/NPC.tscn" id="3_jpanv"]
 [ext_resource type="PackedScene" uid="uid://dkuouef6slmk1" path="res://Scenes/test_enemy.tscn" id="4_foia1"]
-[ext_resource type="PackedScene" uid="uid://ct02a8oa5e0h1" path="res://Scenes/potion.tscn" id="5_ww542"]
 [ext_resource type="PackedScene" uid="uid://pggmyc2ga2uw" path="res://Scenes/spike_trap.tscn" id="6_jpanv"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="7_foia1"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="9_r4p77"]
 
 [node name="Demo Scene" type="Node2D" unique_id=861680220]
 script = ExtResource("1_51fmb")
@@ -36,5 +36,4 @@ position = Vector2(245, 319)
 [node name="test_enemy2" parent="." unique_id=1082715768 instance=ExtResource("4_foia1")]
 position = Vector2(793, 177)
 
-[node name="potion" parent="." unique_id=1825292831 instance=ExtResource("5_ww542")]
-position = Vector2(210, 206)
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("9_r4p77")]

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://4rvrpl3ca0i8"]
+
+[ext_resource type="Script" uid="uid://cg24xxtg0yj1m" path="res://Scripts/game_over_screen.gd" id="1_y8man"]
+[ext_resource type="Texture2D" uid="uid://bv83ftd5hadge" path="res://Sprites/Solid_black.svg.webp" id="2_kk8k2"]
+[ext_resource type="Texture2D" uid="uid://breobjqulqybk" path="res://Sprites/Game Over.png" id="3_e5yba"]
+
+[node name="Game Over Screen" type="Node2D" unique_id=565358088]
+position = Vector2(199, 205)
+script = ExtResource("1_y8man")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1322316529]
+position = Vector2(398, 114)
+scale = Vector2(1, 0.54843754)
+texture = ExtResource("2_kk8k2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1095990499]
+position = Vector2(425, 168)
+scale = Vector2(6.5133333, 6.86)
+texture = ExtResource("3_e5yba")
+
+[node name="Label" type="Label" parent="." unique_id=1992293702]
+offset_left = 268.0
+offset_top = 277.0
+offset_right = 460.0
+offset_bottom = 300.0
+text = "Press Space to Try Again."

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d4jjxokq52hce"]
 
-[ext_resource type="Script" uid="uid://bu220gogvyej0" path="res://Scenes/laser.gd" id="1_mou6w"]
+[ext_resource type="Script" uid="uid://bu220gogvyej0" path="res://Scripts/laser.gd" id="1_mou6w"]
 [ext_resource type="Texture2D" uid="uid://dg7cpef6uparj" path="res://Sprites/laser.png" id="1_r1bh0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r1bh0"]

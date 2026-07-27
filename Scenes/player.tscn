@@ -4,10 +4,7 @@
 [ext_resource type="Script" uid="uid://c4i7lk2cujbjx" path="res://Scripts/player.gd" id="1_onrkg"]
 [ext_resource type="PackedScene" uid="uid://3iy4ai2a8lcg" path="res://Scenes/sword.tscn" id="3_i3pqv"]
 [ext_resource type="PackedScene" uid="uid://uylamruao411" path="res://Scenes/health_bar.tscn" id="4_hqtel"]
-[ext_resource type="Texture2D" uid="uid://8mki4mnjuts7" path="res://Sprites/red_key.png" id="5_3smsa"]
-[ext_resource type="Texture2D" uid="uid://dlodqg4bjjri5" path="res://Sprites/yellow_key.png" id="6_8erm5"]
-[ext_resource type="Texture2D" uid="uid://dekom2bn4g2ho" path="res://Sprites/blue_key.png" id="7_f1ek2"]
-[ext_resource type="PackedScene" uid="uid://b3hfr1h5t0ml4" path="res://boomerang.tscn" id="8_8erm5"]
+[ext_resource type="PackedScene" uid="uid://b3hfr1h5t0ml4" path="res://Scenes/boomerang.tscn" id="8_8erm5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
 size = Vector2(28, 48)
@@ -15,11 +12,8 @@ size = Vector2(28, 48)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
 size = Vector2(30, 50)
 
-[node name="player" type="CharacterBody2D" unique_id=827082621 node_paths=PackedStringArray("red", "blue", "yellow")]
+[node name="player" type="CharacterBody2D" unique_id=827082621]
 script = ExtResource("1_onrkg")
-red = NodePath("RedKey")
-blue = NodePath("BlueKey")
-yellow = NodePath("YellowKey")
 
 [node name="Health Bar" parent="." unique_id=1943210098 node_paths=PackedStringArray("player") instance=ExtResource("4_hqtel")]
 position = Vector2(-1, -43)
@@ -40,21 +34,6 @@ shape = SubResource("RectangleShape2D_onrkg")
 
 [node name="sword" parent="." unique_id=256732470 instance=ExtResource("3_i3pqv")]
 position = Vector2(-1, -53)
-
-[node name="RedKey" type="Sprite2D" parent="." unique_id=1185962412]
-position = Vector2(-10.999998, 36)
-scale = Vector2(0.36999986, 0.36999986)
-texture = ExtResource("5_3smsa")
-
-[node name="YellowKey" type="Sprite2D" parent="." unique_id=945663172]
-position = Vector2(11, 36)
-scale = Vector2(0.37000006, 0.37000006)
-texture = ExtResource("6_8erm5")
-
-[node name="BlueKey" type="Sprite2D" parent="." unique_id=1795113368]
-position = Vector2(0, 36)
-scale = Vector2(0.38, 0.38)
-texture = ExtResource("7_f1ek2")
 
 [node name="boomerang" parent="." unique_id=2057728936 instance=ExtResource("8_8erm5")]
 

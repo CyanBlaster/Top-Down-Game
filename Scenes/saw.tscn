@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://f6iyufeyufr"]
 
 [ext_resource type="Texture2D" uid="uid://cq0qq17r81o4u" path="res://Sprites/SAW.png" id="1_7c5v0"]
-[ext_resource type="Script" uid="uid://bei5abchewer3" path="res://saw.gd" id="1_ddabk"]
+[ext_resource type="Script" uid="uid://bei5abchewer3" path="res://Scripts/saw.gd" id="1_ddabk"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ddabk"]
 radius = 23.021729

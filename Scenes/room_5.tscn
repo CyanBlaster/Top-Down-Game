@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_qcrq8"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_arv8k"]
 [ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="4_faa2o"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="6_kol3q"]
 
 [node name="room_5" type="Node2D" unique_id=806118936]
 script = ExtResource("1_dkl7r")
@@ -24,3 +25,5 @@ texture = ExtResource("2_faa2o")
 
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_qcrq8")]
 position = Vector2(546, 340)
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("6_kol3q")]

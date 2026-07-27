@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_ufesg"]
 [ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="3_eknpw"]
 [ext_resource type="PackedScene" uid="uid://bxae063j035d5" path="res://Scenes/miniboss.tscn" id="5_2bjbd"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="6_flo7b"]
 
 [node name="room_8" type="Node2D" unique_id=564602051]
 script = ExtResource("1_l01su")
@@ -27,3 +28,5 @@ position = Vector2(560, 334)
 
 [node name="Miniboss" parent="." unique_id=2067418818 instance=ExtResource("5_2bjbd")]
 position = Vector2(270, 318)
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("6_flo7b")]

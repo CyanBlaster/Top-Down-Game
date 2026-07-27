@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bi5aadmi26tiv"]
 
 [ext_resource type="Texture2D" uid="uid://451cne30522l" path="res://Sprites/boss_fight.png" id="1_0bnu1"]
-[ext_resource type="Script" uid="uid://d2a7pdkiqexwl" path="res://Scenes/boss.gd" id="1_wwfse"]
+[ext_resource type="Script" uid="uid://d2a7pdkiqexwl" path="res://Scripts/boss.gd" id="1_wwfse"]
 [ext_resource type="PackedScene" uid="uid://d4jjxokq52hce" path="res://Scenes/laser.tscn" id="3_cxrok"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6xxrv"]

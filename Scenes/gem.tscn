@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://coe7nfl4luk4x"]
+
+[ext_resource type="Script" uid="uid://d1y64lto747b4" path="res://Scenes/gem.gd" id="1_0xstn"]
+[ext_resource type="Texture2D" uid="uid://3rx5x0w51dl2" path="res://Sprites/gem.png" id="1_bti4x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xstn"]
+size = Vector2(29, 37)
+
+[node name="Gem" type="StaticBody2D" unique_id=510918734]
+script = ExtResource("1_0xstn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=856135492]
+texture = ExtResource("1_bti4x")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1168467261]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=753998174]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_0xstn")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

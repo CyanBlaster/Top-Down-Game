@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_ulsef"]
 [ext_resource type="PackedScene" uid="uid://cqurx4jkmmjcs" path="res://Scenes/vert_portal.tscn" id="4_4rkv1"]
 [ext_resource type="PackedScene" uid="uid://cm7r7hselbsn5" path="res://Scenes/teleport_block.tscn" id="5_4rkv1"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="7_xjeje"]
 
 [node name="room_6" type="Node2D" unique_id=146539990]
 script = ExtResource("1_p0lqk")
@@ -29,3 +30,5 @@ position = Vector2(596, 346)
 [node name="teleport_block" parent="." unique_id=634964427 instance=ExtResource("5_4rkv1")]
 position = Vector2(1019, 529)
 room_change = 8
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("7_xjeje")]

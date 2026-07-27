@@ -5,7 +5,15 @@
 [ext_resource type="PackedScene" uid="uid://mosof74viw70" path="res://Scenes/player.tscn" id="2_jvs36"]
 [ext_resource type="PackedScene" uid="uid://c12t02r1e7sih" path="res://Scenes/portal.tscn" id="3_8i4xe"]
 [ext_resource type="PackedScene" uid="uid://cvqk5sym8u61p" path="res://Scenes/yellow_key.tscn" id="4_60452"]
-[ext_resource type="PackedScene" uid="uid://f6iyufeyufr" path="res://saw.tscn" id="6_jjqyy"]
+[ext_resource type="PackedScene" uid="uid://f6iyufeyufr" path="res://Scenes/saw.tscn" id="6_jjqyy"]
+[ext_resource type="Texture2D" uid="uid://bv83ftd5hadge" path="res://Sprites/Solid_black.svg.webp" id="7_4xp0s"]
+[ext_resource type="PackedScene" uid="uid://b6ju6ljkkijik" path="res://Scenes/hud.tscn" id="7_7fjok"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q66hy"]
+size = Vector2(450, 93)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eyufp"]
+size = Vector2(113, 419)
 
 [node name="room_9" type="Node2D" unique_id=1865316698]
 script = ExtResource("1_s16of")
@@ -23,6 +31,29 @@ position = Vector2(576, 325)
 scale = Vector2(24.04, 14)
 texture = ExtResource("2_ft3a8")
 
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=416152546]
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacle" unique_id=473264932]
+position = Vector2(926.5, 423.5)
+scale = Vector2(0.3523437, 0.07265624)
+texture = ExtResource("7_4xp0s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacle" unique_id=1103284890]
+position = Vector2(927, 423.5)
+shape = SubResource("RectangleShape2D_q66hy")
+
+[node name="Obstacle2" type="StaticBody2D" parent="." unique_id=1013309840]
+position = Vector2(-13, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Obstacle2" unique_id=1444548533]
+position = Vector2(772, 184.24998)
+scale = Vector2(0.089453064, 0.32382813)
+texture = ExtResource("7_4xp0s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacle2" unique_id=2111850328]
+position = Vector2(772.5, 181.5)
+shape = SubResource("RectangleShape2D_eyufp")
+
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_jvs36")]
 position = Vector2(554, 324)
 
@@ -36,3 +67,5 @@ move = 1
 [node name="saw2" parent="." unique_id=594823903 instance=ExtResource("6_jjqyy")]
 position = Vector2(340, 565)
 move = 1
+
+[node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("7_7fjok")]

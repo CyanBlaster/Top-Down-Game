@@ -6,34 +6,20 @@ const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 var damage_timer = 0
 
-@export var red : Sprite2D
-@export var blue : Sprite2D
-@export var yellow : Sprite2D
+
 
 func _ready() -> void:
-	global.weapon = 1
+	pass
 	
 
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("weapon 1"):
 		global.weapon = 1
-	if Input.is_action_just_pressed("weapon 2"):
+	if Input.is_action_just_pressed("weapon 2") && global.boomerang:
 		global.weapon = 2
-	if(global.red):
-		red.show()
-	else:
-		red.hide()
-	if(global.blue):
-		blue.show()
-	else:
-		blue.hide()
-	if(global.yellow):
-		yellow.show()
-	else:
-		yellow.hide()
 	
 	if(global.health <= 0):
-		get_tree().change_scene_to_file("res://Scenes/demo_scene.tscn")
+		get_tree().change_scene_to_file("res://Scenes/game_over_screen.tscn")
 		global.health = 6
 
 func _physics_process(delta: float) -> void:
@@ -44,7 +30,7 @@ func _physics_process(delta: float) -> void:
 		velocity = direction * SPEED
 		#velocity.y = direction * SPEED
 	else:
-		velocity = Vector2.ZERO 
+		velocity = Vector2.ZERO
 	move_and_slide()
 
 func _on_player_area_entered(area: Area2D) -> void:
