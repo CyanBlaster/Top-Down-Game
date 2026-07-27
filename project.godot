@@ -18,11 +18,16 @@ config/icon="res://Sprites/enemy.svg"
 [autoload]
 
 global="*uid://de7j5wmvqq5j4"
+Music="*uid://cdqxt3kfixmhl"
 
 [display]
 
 window/size/mode=3
 window/stretch/mode="canvas_items"
+
+[editor]
+
+version_control/autoload_on_startup=true
 
 [editor_plugins]
 

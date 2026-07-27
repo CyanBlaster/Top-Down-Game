@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bk5me8ldknisx" path="res://Scripts/npc.gd" id="1_ll5ud"]
 [ext_resource type="Texture2D" uid="uid://g7dh27ditevb" path="res://Sprites/NPC1.png" id="1_twre2"]
+[ext_resource type="Texture2D" uid="uid://ljon4oaogw0w" path="res://Sprites/dead_NPC.png" id="3_xs5w8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ll5ud"]
 size = Vector2(31, 49)
@@ -9,17 +10,22 @@ size = Vector2(31, 49)
 [sub_resource type="CircleShape2D" id="CircleShape2D_ll5ud"]
 radius = 70.64347
 
-[node name="NPC 1" type="CharacterBody2D" unique_id=548983514 node_paths=PackedStringArray("dialogue", "hurt_dialogue")]
+[node name="NPC 1" type="CharacterBody2D" unique_id=548983514 node_paths=PackedStringArray("dialogue", "hurt_dialogue", "alive", "dead")]
 script = ExtResource("1_ll5ud")
 dialogue = NodePath("Label")
 hurt_dialogue = NodePath("Label2")
+alive = NodePath("Alive")
+dead = NodePath("Dead")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1714042274]
 position = Vector2(-1.5, 0.5)
 shape = SubResource("RectangleShape2D_ll5ud")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1873192405]
+[node name="Alive" type="Sprite2D" parent="." unique_id=1873192405]
 texture = ExtResource("1_twre2")
+
+[node name="Dead" type="Sprite2D" parent="." unique_id=621484243]
+texture = ExtResource("3_xs5w8")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=2006147916]
 

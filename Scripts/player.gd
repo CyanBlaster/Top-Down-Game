@@ -21,6 +21,14 @@ func _process(_delta: float) -> void:
 	if(global.health <= 0):
 		get_tree().change_scene_to_file("res://Scenes/game_over_screen.tscn")
 		global.health = 6
+	if Input.is_action_pressed("left"):
+		global.direction = 1
+	elif Input.is_action_pressed("right"):
+		global.direction = 2
+	elif Input.is_action_pressed("up"):
+		global.direction = 3
+	elif Input.is_action_pressed("down"):
+		global.direction = 4
 
 func _physics_process(delta: float) -> void:
 	if(damage_timer > 0):

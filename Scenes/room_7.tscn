@@ -30,22 +30,34 @@ texture = ExtResource("2_vbg40")
 position = Vector2(534, 364)
 
 [node name="blue_key" parent="." unique_id=1128430740 instance=ExtResource("4_hxc3c")]
-position = Vector2(198, 112)
+position = Vector2(324, 117)
 
 [node name="Spike Trap" parent="." unique_id=1245851741 instance=ExtResource("5_hel6c")]
-position = Vector2(148, 53)
+position = Vector2(269, 51)
 
 [node name="Spike Trap" parent="Spike Trap" unique_id=1381283920 instance=ExtResource("5_hel6c")]
-position = Vector2(98, 0)
+position = Vector2(114, 2)
 
 [node name="Spike Trap" parent="Spike Trap/Spike Trap" unique_id=1280771520 instance=ExtResource("5_hel6c")]
-position = Vector2(-2, 113)
+position = Vector2(-1, 124)
 
 [node name="Spike Trap" parent="Spike Trap/Spike Trap/Spike Trap" unique_id=1250236541 instance=ExtResource("5_hel6c")]
-position = Vector2(-97, 0)
+position = Vector2(-112, -1)
+
+[node name="Spike Trap2" parent="Spike Trap" unique_id=314680407 instance=ExtResource("5_hel6c")]
+position = Vector2(-231, -3)
+
+[node name="Spike Trap" parent="Spike Trap/Spike Trap2" unique_id=106661846 instance=ExtResource("5_hel6c")]
+position = Vector2(114, 2)
+
+[node name="Spike Trap" parent="Spike Trap/Spike Trap2/Spike Trap" unique_id=1989057660 instance=ExtResource("5_hel6c")]
+position = Vector2(-1, 124)
+
+[node name="Spike Trap" parent="Spike Trap/Spike Trap2/Spike Trap/Spike Trap" unique_id=1804749094 instance=ExtResource("5_hel6c")]
+position = Vector2(-112, -1)
 
 [node name="Block" parent="." unique_id=1130996762 instance=ExtResource("6_gvmp5")]
-position = Vector2(140, 263)
+position = Vector2(276, 257)
 
 [node name="Block2" parent="Block" unique_id=565492015 instance=ExtResource("6_gvmp5")]
 position = Vector2(52, 0)

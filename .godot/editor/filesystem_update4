@@ -5,3 +5,11 @@ res://Scripts/boss.gd
 res://Scenes/hud.tscn
 res://Scenes/victory_screen.tscn
 res://Scenes/victory_screen.gd
+res://Scenes/room_7.tscn
+res://Sounds/music.tscn
+res://Scenes/demo_scene.tscn
+res://Scenes/NPC.tscn
+res://Scripts/npc.gd
+res://Scripts/boomerang.gd
+res://Scripts/global.gd
+res://Scripts/player.gd

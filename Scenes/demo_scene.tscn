@@ -22,13 +22,13 @@ position = Vector2(556, -11)
 room_change = 2
 
 [node name="Spike Trap" parent="." unique_id=1245851741 instance=ExtResource("6_jpanv")]
-position = Vector2(152, 130)
+position = Vector2(243, 318)
 
 [node name="player" parent="." unique_id=827082621 instance=ExtResource("2_ww542")]
-position = Vector2(556, 147)
+position = Vector2(559, 517)
 
 [node name="CharacterBody2D" parent="." unique_id=548983514 instance=ExtResource("3_jpanv")]
-position = Vector2(431, 451)
+position = Vector2(556, 238)
 
 [node name="test_enemy" parent="." unique_id=1687798481 instance=ExtResource("4_foia1")]
 position = Vector2(245, 319)
@@ -37,3 +37,10 @@ position = Vector2(245, 319)
 position = Vector2(793, 177)
 
 [node name="HUD" parent="." unique_id=2072254668 instance=ExtResource("9_r4p77")]
+
+[node name="Label" type="Label" parent="." unique_id=35869765]
+offset_left = 168.0
+offset_top = 403.0
+offset_right = 943.0
+offset_bottom = 426.0
+text = "Use arrow keys to move, space to attack, and number keys to swap weapons when you obtain them."

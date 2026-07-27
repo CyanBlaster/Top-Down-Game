@@ -16,16 +16,16 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	#top_level = true
 	
-	if(Input.is_action_pressed("left") && timer <= 0):
+	if(global.direction == 1 && timer <= 0):
 		rotation = -PI/2
 		recent_direction = Vector2(-1, 0)
-	elif(Input.is_action_pressed("right") && timer <= 0):
+	elif(global.direction == 2 && timer <= 0):
 		rotation = PI/2
 		recent_direction = Vector2(1, 0)
-	elif(Input.is_action_pressed("up") && timer <= 0):
+	elif(global.direction == 3 && timer <= 0):
 		rotation = 0
 		recent_direction = Vector2(0, -1)
-	elif(Input.is_action_pressed("down") && timer <= 0):
+	elif(global.direction == 4 && timer <= 0):
 		rotation = PI
 		recent_direction = Vector2(0, 1)
 
@@ -55,12 +55,14 @@ func _physics_process(delta: float) -> void:
 			
 		back_timer -= delta
 		if(back_timer <= 0):
+			slash = false
 			hide()
 			a.set_deferred("disabled", true)
 			timer = 0
 	
 	
 	if(Input.is_action_just_pressed("ui_accept") && !slash && global.weapon == 2):
+		slash = true
 		a.set_deferred("disabled", false)
 		boomerang_timer = 1
 		show()
